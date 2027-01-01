@@ -1,0 +1,10 @@
+.pio/
+.vscode/
+build/
+dist/
+*.fap
+*.elf
+*.bin
+*.map
+__pycache__/
+*.pyc

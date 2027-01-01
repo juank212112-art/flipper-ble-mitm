@@ -1,0 +1,13 @@
+App(
+    appid="ble_mitm",
+    name="BLE MITM",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ble_mitm_app",
+    stack_size=4 * 1024,
+    fap_category="GPIO",
+    fap_icon="images/ble_mitm_10px.png",
+    fap_icon_assets="images",
+    fap_author="@juank212112",
+    fap_description="BLE MITM testing tool using ESP32 via UART GPIO",
+    fap_version="1.0",
+)
